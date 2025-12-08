@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("gadgetmart-backend.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fb6c1e130945cccf5b4d31c6cf8788c5926db783")]
 [assembly: System.Reflection.AssemblyProductAttribute("gadgetmart-backend.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("gadgetmart-backend.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
