@@ -1,0 +1,760 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/applemacBook_c9cbc5200c58445bb2f2d38b366600d8.202ttljj04.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\applemacBook_c9cbc5200c58445bb2f2d38b366600d8.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"202ttljj04"},{"Name":"integrity","Value":"sha256-nq/3qmrmNNzzzNs/fMbBk\u002BCqj3k3xwql/QnEONWfL6Q="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/applemacBook_c9cbc5200c58445bb2f2d38b366600d8.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"16807"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022nq/3qmrmNNzzzNs/fMbBk\u002BCqj3k3xwql/QnEONWfL6Q=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:04:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/applemacBook_c9cbc5200c58445bb2f2d38b366600d8.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\applemacBook_c9cbc5200c58445bb2f2d38b366600d8.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-nq/3qmrmNNzzzNs/fMbBk\u002BCqj3k3xwql/QnEONWfL6Q="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"16807"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022nq/3qmrmNNzzzNs/fMbBk\u002BCqj3k3xwql/QnEONWfL6Q=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:04:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/background_194097ebd32542bcb5b00df94b032e28.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\background_194097ebd32542bcb5b00df94b032e28.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"55849"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 29 Oct 2025 16:59:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/background_194097ebd32542bcb5b00df94b032e28.u020li0l06.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\background_194097ebd32542bcb5b00df94b032e28.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"u020li0l06"},{"Name":"integrity","Value":"sha256-wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/background_194097ebd32542bcb5b00df94b032e28.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"55849"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 29 Oct 2025 16:59:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/background_592ea4e1dbc64bba91fe130e43c566c1.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\background_592ea4e1dbc64bba91fe130e43c566c1.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"55849"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 13:49:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/background_592ea4e1dbc64bba91fe130e43c566c1.u020li0l06.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\background_592ea4e1dbc64bba91fe130e43c566c1.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"u020li0l06"},{"Name":"integrity","Value":"sha256-wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/background_592ea4e1dbc64bba91fe130e43c566c1.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"55849"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 13:49:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/background_71a11fa1e72f42f2a6376f1d73cdfe38.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\background_71a11fa1e72f42f2a6376f1d73cdfe38.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"55849"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:20:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/background_71a11fa1e72f42f2a6376f1d73cdfe38.u020li0l06.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\background_71a11fa1e72f42f2a6376f1d73cdfe38.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"u020li0l06"},{"Name":"integrity","Value":"sha256-wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/background_71a11fa1e72f42f2a6376f1d73cdfe38.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"55849"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:20:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/background_ad215047f8fc4644bc02cdb1a3becf0e.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\background_ad215047f8fc4644bc02cdb1a3becf0e.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"55849"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:20:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/background_ad215047f8fc4644bc02cdb1a3becf0e.u020li0l06.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\background_ad215047f8fc4644bc02cdb1a3becf0e.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"u020li0l06"},{"Name":"integrity","Value":"sha256-wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/background_ad215047f8fc4644bc02cdb1a3becf0e.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"55849"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:20:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/background_e9f2b931446745a2aeb3a9aa5632b5c3.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\background_e9f2b931446745a2aeb3a9aa5632b5c3.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"55849"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE=\u0022"},{"Name":"Last-Modified","Value":"Mon, 03 Nov 2025 19:20:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/background_e9f2b931446745a2aeb3a9aa5632b5c3.u020li0l06.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\background_e9f2b931446745a2aeb3a9aa5632b5c3.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"u020li0l06"},{"Name":"integrity","Value":"sha256-wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/background_e9f2b931446745a2aeb3a9aa5632b5c3.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"55849"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022wvhioECc9bGB4bzahydl14NMXytyw7/Iz0A/GH8LvWE=\u0022"},{"Name":"Last-Modified","Value":"Mon, 03 Nov 2025 19:20:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/blueeeeee_d5a9a1400eed4f409c91445e37050ed5.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\blueeeeee_d5a9a1400eed4f409c91445e37050ed5.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Dx7zl7VTQq9RZvyGf4vD8KmrdsuN6ioCJcFPq9Ubq7o="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"116568"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Dx7zl7VTQq9RZvyGf4vD8KmrdsuN6ioCJcFPq9Ubq7o=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 13:49:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/blueeeeee_d5a9a1400eed4f409c91445e37050ed5.zzsxppx11o.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\blueeeeee_d5a9a1400eed4f409c91445e37050ed5.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"zzsxppx11o"},{"Name":"integrity","Value":"sha256-Dx7zl7VTQq9RZvyGf4vD8KmrdsuN6ioCJcFPq9Ubq7o="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/blueeeeee_d5a9a1400eed4f409c91445e37050ed5.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"116568"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Dx7zl7VTQq9RZvyGf4vD8KmrdsuN6ioCJcFPq9Ubq7o=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 13:49:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/book 2_00077d05176a4caebaec061cd501e76a.4tz01d1ui6.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\book 2_00077d05176a4caebaec061cd501e76a.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"4tz01d1ui6"},{"Name":"integrity","Value":"sha256-SDrpW3efwSNtuXsbSgRHtA1KLCVIycXe/PdGEHtbh7s="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/book 2_00077d05176a4caebaec061cd501e76a.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"893524"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022SDrpW3efwSNtuXsbSgRHtA1KLCVIycXe/PdGEHtbh7s=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:29:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/book 2_00077d05176a4caebaec061cd501e76a.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\book 2_00077d05176a4caebaec061cd501e76a.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-SDrpW3efwSNtuXsbSgRHtA1KLCVIycXe/PdGEHtbh7s="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"893524"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022SDrpW3efwSNtuXsbSgRHtA1KLCVIycXe/PdGEHtbh7s=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:29:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/book_06a07c437d7e467987bf7ccec98eb334.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\book_06a07c437d7e467987bf7ccec98eb334.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-FBOVyKp\u002B9KsBg3TkSFiYJwUuLQBssdM443D2msqRLMI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"104602"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022FBOVyKp\u002B9KsBg3TkSFiYJwUuLQBssdM443D2msqRLMI=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:29:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/book_06a07c437d7e467987bf7ccec98eb334.koyibe36id.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\book_06a07c437d7e467987bf7ccec98eb334.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"koyibe36id"},{"Name":"integrity","Value":"sha256-FBOVyKp\u002B9KsBg3TkSFiYJwUuLQBssdM443D2msqRLMI="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/book_06a07c437d7e467987bf7ccec98eb334.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"104602"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022FBOVyKp\u002B9KsBg3TkSFiYJwUuLQBssdM443D2msqRLMI=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:29:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/book_d3578c55c6a6461b8c38c9f9333c1fc8.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\book_d3578c55c6a6461b8c38c9f9333c1fc8.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-FBOVyKp\u002B9KsBg3TkSFiYJwUuLQBssdM443D2msqRLMI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"104602"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022FBOVyKp\u002B9KsBg3TkSFiYJwUuLQBssdM443D2msqRLMI=\u0022"},{"Name":"Last-Modified","Value":"Thu, 30 Oct 2025 16:49:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/book_d3578c55c6a6461b8c38c9f9333c1fc8.koyibe36id.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\book_d3578c55c6a6461b8c38c9f9333c1fc8.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"koyibe36id"},{"Name":"integrity","Value":"sha256-FBOVyKp\u002B9KsBg3TkSFiYJwUuLQBssdM443D2msqRLMI="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/book_d3578c55c6a6461b8c38c9f9333c1fc8.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"104602"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022FBOVyKp\u002B9KsBg3TkSFiYJwUuLQBssdM443D2msqRLMI=\u0022"},{"Name":"Last-Modified","Value":"Thu, 30 Oct 2025 16:49:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/cartitem2_6eb3ad5d6738458a9d785fea613cad25.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\cartitem2_6eb3ad5d6738458a9d785fea613cad25.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"96293"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko=\u0022"},{"Name":"Last-Modified","Value":"Thu, 30 Oct 2025 17:05:44 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/cartitem2_6eb3ad5d6738458a9d785fea613cad25.kdarxgyhbb.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\cartitem2_6eb3ad5d6738458a9d785fea613cad25.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kdarxgyhbb"},{"Name":"integrity","Value":"sha256-uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/cartitem2_6eb3ad5d6738458a9d785fea613cad25.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"96293"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko=\u0022"},{"Name":"Last-Modified","Value":"Thu, 30 Oct 2025 17:05:44 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/cartitem2_83558ce4dc6c4326931781ca332af779.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\cartitem2_83558ce4dc6c4326931781ca332af779.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"96293"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:20:06 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/cartitem2_83558ce4dc6c4326931781ca332af779.kdarxgyhbb.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\cartitem2_83558ce4dc6c4326931781ca332af779.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kdarxgyhbb"},{"Name":"integrity","Value":"sha256-uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/cartitem2_83558ce4dc6c4326931781ca332af779.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"96293"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:20:06 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/cartitem2_8a2cae8df63a4a469eadb16a035873c4.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\cartitem2_8a2cae8df63a4a469eadb16a035873c4.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"96293"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:20:06 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/cartitem2_8a2cae8df63a4a469eadb16a035873c4.kdarxgyhbb.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\cartitem2_8a2cae8df63a4a469eadb16a035873c4.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kdarxgyhbb"},{"Name":"integrity","Value":"sha256-uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/cartitem2_8a2cae8df63a4a469eadb16a035873c4.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"96293"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022uDFbI83jDOeK1FzGY4cXngJ9Xf72uMslnemCBvEcNko=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 17:20:06 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/cartitem_77a24c5789144a598520c93560109288.4rtjppvnwx.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\cartitem_77a24c5789144a598520c93560109288.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"4rtjppvnwx"},{"Name":"integrity","Value":"sha256-YIr3si03yz4q3MwS1kxOMAQUffAaNyIvbESTMz8W4EE="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/cartitem_77a24c5789144a598520c93560109288.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"133587"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022YIr3si03yz4q3MwS1kxOMAQUffAaNyIvbESTMz8W4EE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 29 Oct 2025 20:33:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/cartitem_77a24c5789144a598520c93560109288.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\cartitem_77a24c5789144a598520c93560109288.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-YIr3si03yz4q3MwS1kxOMAQUffAaNyIvbESTMz8W4EE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"133587"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022YIr3si03yz4q3MwS1kxOMAQUffAaNyIvbESTMz8W4EE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 29 Oct 2025 20:33:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/cartitem_eaac90f30d204c0c8dfc435ef0263c5e.4rtjppvnwx.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\cartitem_eaac90f30d204c0c8dfc435ef0263c5e.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"4rtjppvnwx"},{"Name":"integrity","Value":"sha256-YIr3si03yz4q3MwS1kxOMAQUffAaNyIvbESTMz8W4EE="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/cartitem_eaac90f30d204c0c8dfc435ef0263c5e.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"133587"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022YIr3si03yz4q3MwS1kxOMAQUffAaNyIvbESTMz8W4EE=\u0022"},{"Name":"Last-Modified","Value":"Thu, 30 Oct 2025 17:05:44 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/cartitem_eaac90f30d204c0c8dfc435ef0263c5e.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\cartitem_eaac90f30d204c0c8dfc435ef0263c5e.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-YIr3si03yz4q3MwS1kxOMAQUffAaNyIvbESTMz8W4EE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"133587"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022YIr3si03yz4q3MwS1kxOMAQUffAaNyIvbESTMz8W4EE=\u0022"},{"Name":"Last-Modified","Value":"Thu, 30 Oct 2025 17:05:44 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/delllatitude2_3451bd7a3767480f9aedf78ebc41496e.1zwsswzyff.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\delllatitude2_3451bd7a3767480f9aedf78ebc41496e.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"1zwsswzyff"},{"Name":"integrity","Value":"sha256-E55aKCZGK1aVNwsF5bRBPOB7DZmX4EWhPg5V2JpLHlc="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/delllatitude2_3451bd7a3767480f9aedf78ebc41496e.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"159884"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022E55aKCZGK1aVNwsF5bRBPOB7DZmX4EWhPg5V2JpLHlc=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:58:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/delllatitude2_3451bd7a3767480f9aedf78ebc41496e.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\delllatitude2_3451bd7a3767480f9aedf78ebc41496e.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-E55aKCZGK1aVNwsF5bRBPOB7DZmX4EWhPg5V2JpLHlc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"159884"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022E55aKCZGK1aVNwsF5bRBPOB7DZmX4EWhPg5V2JpLHlc=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:58:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/delllatitude3_f5470ad102374d4f943964d973c1f5ef.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\delllatitude3_f5470ad102374d4f943964d973c1f5ef.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ay4YTdrk53M5ikMrWFH2KMwEMx6gpKkKYyyBumcSw3Y="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"128622"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022ay4YTdrk53M5ikMrWFH2KMwEMx6gpKkKYyyBumcSw3Y=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:58:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/delllatitude3_f5470ad102374d4f943964d973c1f5ef.ze1x1amlqj.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\delllatitude3_f5470ad102374d4f943964d973c1f5ef.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ze1x1amlqj"},{"Name":"integrity","Value":"sha256-ay4YTdrk53M5ikMrWFH2KMwEMx6gpKkKYyyBumcSw3Y="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/delllatitude3_f5470ad102374d4f943964d973c1f5ef.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"128622"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022ay4YTdrk53M5ikMrWFH2KMwEMx6gpKkKYyyBumcSw3Y=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:58:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/delllatitude5789_eaea5fb5c1dc4bc384967058a2550fa2.4oet0cbevk.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\delllatitude5789_eaea5fb5c1dc4bc384967058a2550fa2.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"4oet0cbevk"},{"Name":"integrity","Value":"sha256-fDAfY0qbC8eTAL9MhmLpx3RLYvKD85dam9w9zJzi7So="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/delllatitude5789_eaea5fb5c1dc4bc384967058a2550fa2.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"73647"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022fDAfY0qbC8eTAL9MhmLpx3RLYvKD85dam9w9zJzi7So=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:58:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/delllatitude5789_eaea5fb5c1dc4bc384967058a2550fa2.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\delllatitude5789_eaea5fb5c1dc4bc384967058a2550fa2.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-fDAfY0qbC8eTAL9MhmLpx3RLYvKD85dam9w9zJzi7So="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"73647"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022fDAfY0qbC8eTAL9MhmLpx3RLYvKD85dam9w9zJzi7So=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:58:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/delllatitude_eaba4b1ab07d4bbe958db8ecba073b86.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\delllatitude_eaba4b1ab07d4bbe958db8ecba073b86.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-he8y6mUTHaqn7lGd0kaZRfbuyAINGVvHY5xBBuOai44="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"157286"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022he8y6mUTHaqn7lGd0kaZRfbuyAINGVvHY5xBBuOai44=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:58:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/delllatitude_eaba4b1ab07d4bbe958db8ecba073b86.zm056ap3mz.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\delllatitude_eaba4b1ab07d4bbe958db8ecba073b86.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"zm056ap3mz"},{"Name":"integrity","Value":"sha256-he8y6mUTHaqn7lGd0kaZRfbuyAINGVvHY5xBBuOai44="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/delllatitude_eaba4b1ab07d4bbe958db8ecba073b86.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"157286"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022he8y6mUTHaqn7lGd0kaZRfbuyAINGVvHY5xBBuOai44=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:58:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/fufu_af942ff64e33419da3a9dd6287a92f20.7t4vz16oqh.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\fufu_af942ff64e33419da3a9dd6287a92f20.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"7t4vz16oqh"},{"Name":"integrity","Value":"sha256-5c5/eCGcd06c3\u002Bu3nPL8iPqKQc6It\u002BReqman3MjDCNM="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/fufu_af942ff64e33419da3a9dd6287a92f20.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"175447"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00225c5/eCGcd06c3\u002Bu3nPL8iPqKQc6It\u002BReqman3MjDCNM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 13:49:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/fufu_af942ff64e33419da3a9dd6287a92f20.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\fufu_af942ff64e33419da3a9dd6287a92f20.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5c5/eCGcd06c3\u002Bu3nPL8iPqKQc6It\u002BReqman3MjDCNM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"175447"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00225c5/eCGcd06c3\u002Bu3nPL8iPqKQc6It\u002BReqman3MjDCNM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 13:49:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/galaxyfold4a_3b34b5039ea345eaaa1303d6a00aa73f.96z79zb3d4.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\galaxyfold4a_3b34b5039ea345eaaa1303d6a00aa73f.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"96z79zb3d4"},{"Name":"integrity","Value":"sha256-0TIevonthIEyWpiPF4zJLnlq5dWARX0sltnywQUww7k="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/galaxyfold4a_3b34b5039ea345eaaa1303d6a00aa73f.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"211984"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00220TIevonthIEyWpiPF4zJLnlq5dWARX0sltnywQUww7k=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:42:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/galaxyfold4a_3b34b5039ea345eaaa1303d6a00aa73f.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\galaxyfold4a_3b34b5039ea345eaaa1303d6a00aa73f.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-0TIevonthIEyWpiPF4zJLnlq5dWARX0sltnywQUww7k="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"211984"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00220TIevonthIEyWpiPF4zJLnlq5dWARX0sltnywQUww7k=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:42:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/galaxyfold4_e596260156a048b291a1912b26fbb9ad.eqr5eucsw4.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\galaxyfold4_e596260156a048b291a1912b26fbb9ad.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"eqr5eucsw4"},{"Name":"integrity","Value":"sha256-puHtrc\u002Bm7KIaPT4XFjrsaQgUAZOJ9c\u002B/cyBLP4hMV1s="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/galaxyfold4_e596260156a048b291a1912b26fbb9ad.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"345486"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022puHtrc\u002Bm7KIaPT4XFjrsaQgUAZOJ9c\u002B/cyBLP4hMV1s=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:42:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/galaxyfold4_e596260156a048b291a1912b26fbb9ad.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\galaxyfold4_e596260156a048b291a1912b26fbb9ad.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-puHtrc\u002Bm7KIaPT4XFjrsaQgUAZOJ9c\u002B/cyBLP4hMV1s="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"345486"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022puHtrc\u002Bm7KIaPT4XFjrsaQgUAZOJ9c\u002B/cyBLP4hMV1s=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:42:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/gaming_92a83ef287e6499590e1efeb363e777a.5e6t36atnh.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\gaming_92a83ef287e6499590e1efeb363e777a.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5e6t36atnh"},{"Name":"integrity","Value":"sha256-nWBQ0H\u002BoiJVOGR0qqBf/rs/Qzz2FnRRWXEDR2UMS3rg="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/gaming_92a83ef287e6499590e1efeb363e777a.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"8536"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022nWBQ0H\u002BoiJVOGR0qqBf/rs/Qzz2FnRRWXEDR2UMS3rg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 29 Oct 2025 20:33:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/gaming_92a83ef287e6499590e1efeb363e777a.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\gaming_92a83ef287e6499590e1efeb363e777a.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-nWBQ0H\u002BoiJVOGR0qqBf/rs/Qzz2FnRRWXEDR2UMS3rg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"8536"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022nWBQ0H\u002BoiJVOGR0qqBf/rs/Qzz2FnRRWXEDR2UMS3rg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 29 Oct 2025 20:33:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/green_a423359710db4ae186c6b0f62fb7ccf9.b1mr8r8ez5.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\green_a423359710db4ae186c6b0f62fb7ccf9.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"b1mr8r8ez5"},{"Name":"integrity","Value":"sha256-sQOJ/rEC5fzo7yz\u002BQPuTcyyT\u002BPvuaj/JNfZzT5Glexk="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/green_a423359710db4ae186c6b0f62fb7ccf9.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"14245"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022sQOJ/rEC5fzo7yz\u002BQPuTcyyT\u002BPvuaj/JNfZzT5Glexk=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 15:32:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/green_a423359710db4ae186c6b0f62fb7ccf9.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\green_a423359710db4ae186c6b0f62fb7ccf9.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-sQOJ/rEC5fzo7yz\u002BQPuTcyyT\u002BPvuaj/JNfZzT5Glexk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"14245"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022sQOJ/rEC5fzo7yz\u002BQPuTcyyT\u002BPvuaj/JNfZzT5Glexk=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 15:32:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/hp84o_c6e48603003e41fb95491000c0f2c27e.ab9soybfi0.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\hp84o_c6e48603003e41fb95491000c0f2c27e.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ab9soybfi0"},{"Name":"integrity","Value":"sha256-Jm5SAZUhvZ8UrsgNoLrIGQQhZHsAGRlRSH58A3gwykU="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/hp84o_c6e48603003e41fb95491000c0f2c27e.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"264492"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Jm5SAZUhvZ8UrsgNoLrIGQQhZHsAGRlRSH58A3gwykU=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Nov 2025 22:46:02 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/hp84o_c6e48603003e41fb95491000c0f2c27e.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\hp84o_c6e48603003e41fb95491000c0f2c27e.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Jm5SAZUhvZ8UrsgNoLrIGQQhZHsAGRlRSH58A3gwykU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"264492"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Jm5SAZUhvZ8UrsgNoLrIGQQhZHsAGRlRSH58A3gwykU=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Nov 2025 22:46:02 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/hp84o_fc0cce83049e47278971e4c3bfc7398c.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\hp84o_fc0cce83049e47278971e4c3bfc7398c.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-sJG49k99FKxwEcSFqpkiRt\u002BJzTFleYrppwBNAnyJLy4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"211741"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022sJG49k99FKxwEcSFqpkiRt\u002BJzTFleYrppwBNAnyJLy4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 15:03:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/hp84o_fc0cce83049e47278971e4c3bfc7398c.wwxcv72pc3.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\hp84o_fc0cce83049e47278971e4c3bfc7398c.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"wwxcv72pc3"},{"Name":"integrity","Value":"sha256-sJG49k99FKxwEcSFqpkiRt\u002BJzTFleYrppwBNAnyJLy4="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/hp84o_fc0cce83049e47278971e4c3bfc7398c.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"211741"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022sJG49k99FKxwEcSFqpkiRt\u002BJzTFleYrppwBNAnyJLy4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 15:03:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/hpx360_01999f3a512243fe922f39331099af04.gkx5zvnkbt.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\hpx360_01999f3a512243fe922f39331099af04.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"gkx5zvnkbt"},{"Name":"integrity","Value":"sha256-0HfqoETdhx3IKL3U2aZI6KyB5U1nZD7ls4ARcRaOhOQ="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/hpx360_01999f3a512243fe922f39331099af04.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"226379"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00220HfqoETdhx3IKL3U2aZI6KyB5U1nZD7ls4ARcRaOhOQ=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 15:03:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/hpx360_01999f3a512243fe922f39331099af04.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\hpx360_01999f3a512243fe922f39331099af04.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-0HfqoETdhx3IKL3U2aZI6KyB5U1nZD7ls4ARcRaOhOQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"226379"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00220HfqoETdhx3IKL3U2aZI6KyB5U1nZD7ls4ARcRaOhOQ=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 15:03:57 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/hpx360_731a719c399b4c8eaa4235824fac17d8.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\hpx360_731a719c399b4c8eaa4235824fac17d8.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-f\u002BwiJ9zi\u002B5RNCw07gPMtpZju6h524FrJbaWstFEhmMs="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"251138"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022f\u002BwiJ9zi\u002B5RNCw07gPMtpZju6h524FrJbaWstFEhmMs=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Nov 2025 22:42:08 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/hpx360_731a719c399b4c8eaa4235824fac17d8.zvs9mzfbh9.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\hpx360_731a719c399b4c8eaa4235824fac17d8.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"zvs9mzfbh9"},{"Name":"integrity","Value":"sha256-f\u002BwiJ9zi\u002B5RNCw07gPMtpZju6h524FrJbaWstFEhmMs="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/hpx360_731a719c399b4c8eaa4235824fac17d8.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"251138"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022f\u002BwiJ9zi\u002B5RNCw07gPMtpZju6h524FrJbaWstFEhmMs=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Nov 2025 22:42:08 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/hpx360_79637a03e0a847b2b6cc60e069aa42d8.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\hpx360_79637a03e0a847b2b6cc60e069aa42d8.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-f\u002BwiJ9zi\u002B5RNCw07gPMtpZju6h524FrJbaWstFEhmMs="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"251138"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022f\u002BwiJ9zi\u002B5RNCw07gPMtpZju6h524FrJbaWstFEhmMs=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Nov 2025 22:44:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/hpx360_79637a03e0a847b2b6cc60e069aa42d8.zvs9mzfbh9.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\hpx360_79637a03e0a847b2b6cc60e069aa42d8.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"zvs9mzfbh9"},{"Name":"integrity","Value":"sha256-f\u002BwiJ9zi\u002B5RNCw07gPMtpZju6h524FrJbaWstFEhmMs="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/hpx360_79637a03e0a847b2b6cc60e069aa42d8.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"251138"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022f\u002BwiJ9zi\u002B5RNCw07gPMtpZju6h524FrJbaWstFEhmMs=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Nov 2025 22:44:07 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/image_82ed8cdc37fe425cb4cdf18b90f69621.e49a09raec.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\image_82ed8cdc37fe425cb4cdf18b90f69621.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"e49a09raec"},{"Name":"integrity","Value":"sha256-Ur/lrRbVcASST3v3\u002BfvZuCv5nFNDaA8aKqVAS0qTFlU="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/image_82ed8cdc37fe425cb4cdf18b90f69621.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"182645"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022Ur/lrRbVcASST3v3\u002BfvZuCv5nFNDaA8aKqVAS0qTFlU=\u0022"},{"Name":"Last-Modified","Value":"Fri, 07 Nov 2025 00:57:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/image_82ed8cdc37fe425cb4cdf18b90f69621.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\image_82ed8cdc37fe425cb4cdf18b90f69621.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Ur/lrRbVcASST3v3\u002BfvZuCv5nFNDaA8aKqVAS0qTFlU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"182645"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022Ur/lrRbVcASST3v3\u002BfvZuCv5nFNDaA8aKqVAS0qTFlU=\u0022"},{"Name":"Last-Modified","Value":"Fri, 07 Nov 2025 00:57:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone-13-pro-max_550ac630b71a4fd7bb24707b2f620680.c4g21bp758.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone-13-pro-max_550ac630b71a4fd7bb24707b2f620680.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"c4g21bp758"},{"Name":"integrity","Value":"sha256-HLvxc0o193BK7u4kAhU\u002Bcq2EAtmv\u002ByGkMDf8/4Py\u002Bhc="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone-13-pro-max_550ac630b71a4fd7bb24707b2f620680.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"130688"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022HLvxc0o193BK7u4kAhU\u002Bcq2EAtmv\u002ByGkMDf8/4Py\u002Bhc=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:01:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone-13-pro-max_550ac630b71a4fd7bb24707b2f620680.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone-13-pro-max_550ac630b71a4fd7bb24707b2f620680.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-HLvxc0o193BK7u4kAhU\u002Bcq2EAtmv\u002ByGkMDf8/4Py\u002Bhc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"130688"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022HLvxc0o193BK7u4kAhU\u002Bcq2EAtmv\u002ByGkMDf8/4Py\u002Bhc=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:01:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone12pro_06049309abbd44fbb80fc3c43d6777b7.h1lsbgxf3o.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone12pro_06049309abbd44fbb80fc3c43d6777b7.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"h1lsbgxf3o"},{"Name":"integrity","Value":"sha256-e6udu5RS4ZHVj8sPrLc7gaMuglAxL5u9UpZZ2rbkmQs="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone12pro_06049309abbd44fbb80fc3c43d6777b7.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"347916"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022e6udu5RS4ZHVj8sPrLc7gaMuglAxL5u9UpZZ2rbkmQs=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:37:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone12pro_06049309abbd44fbb80fc3c43d6777b7.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone12pro_06049309abbd44fbb80fc3c43d6777b7.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-e6udu5RS4ZHVj8sPrLc7gaMuglAxL5u9UpZZ2rbkmQs="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"347916"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022e6udu5RS4ZHVj8sPrLc7gaMuglAxL5u9UpZZ2rbkmQs=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:37:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone13promax_6f5513b909d643a9a921b3c08290169f.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone13promax_6f5513b909d643a9a921b3c08290169f.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Nxmmuvv7/AFbwxl5MT7NLYdgHHWf82h8JLQl0Cs8wAk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"30002"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Nxmmuvv7/AFbwxl5MT7NLYdgHHWf82h8JLQl0Cs8wAk=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:01:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone13promax_6f5513b909d643a9a921b3c08290169f.rr1xul0d9n.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone13promax_6f5513b909d643a9a921b3c08290169f.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"rr1xul0d9n"},{"Name":"integrity","Value":"sha256-Nxmmuvv7/AFbwxl5MT7NLYdgHHWf82h8JLQl0Cs8wAk="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone13promax_6f5513b909d643a9a921b3c08290169f.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"30002"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Nxmmuvv7/AFbwxl5MT7NLYdgHHWf82h8JLQl0Cs8wAk=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:01:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone14problack_faab8a5b41aa4a1f95ab7fcadf5c3d4c.ezfbexgk43.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone14problack_faab8a5b41aa4a1f95ab7fcadf5c3d4c.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ezfbexgk43"},{"Name":"integrity","Value":"sha256-VuhDnrs35i7trirUBLGb\u002BpU7C0bzwNKtDPi5eh2aAc4="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone14problack_faab8a5b41aa4a1f95ab7fcadf5c3d4c.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"258835"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022VuhDnrs35i7trirUBLGb\u002BpU7C0bzwNKtDPi5eh2aAc4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:39:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone14problack_faab8a5b41aa4a1f95ab7fcadf5c3d4c.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone14problack_faab8a5b41aa4a1f95ab7fcadf5c3d4c.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-VuhDnrs35i7trirUBLGb\u002BpU7C0bzwNKtDPi5eh2aAc4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"258835"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022VuhDnrs35i7trirUBLGb\u002BpU7C0bzwNKtDPi5eh2aAc4=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:39:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone14propurple2_fe8ddd3eb21f455a816620fe9999cd90.0vse7d03ub.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone14propurple2_fe8ddd3eb21f455a816620fe9999cd90.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"0vse7d03ub"},{"Name":"integrity","Value":"sha256-ZPvS8H1ByhX\u002BRQajkwTmCbl/SBSWU8/ZoGUmvTrh6CQ="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone14propurple2_fe8ddd3eb21f455a816620fe9999cd90.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"99913"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022ZPvS8H1ByhX\u002BRQajkwTmCbl/SBSWU8/ZoGUmvTrh6CQ=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 20:38:40 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone14propurple2_fe8ddd3eb21f455a816620fe9999cd90.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone14propurple2_fe8ddd3eb21f455a816620fe9999cd90.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ZPvS8H1ByhX\u002BRQajkwTmCbl/SBSWU8/ZoGUmvTrh6CQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"99913"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022ZPvS8H1ByhX\u002BRQajkwTmCbl/SBSWU8/ZoGUmvTrh6CQ=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 20:38:40 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone14propurple3_f2b7b621868344fbad57cc76c088a5b5.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone14propurple3_f2b7b621868344fbad57cc76c088a5b5.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Wls9of/oWF7TTSHOcmjCbLJKtrTx7dWpZC75ohmyx8Y="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"112375"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Wls9of/oWF7TTSHOcmjCbLJKtrTx7dWpZC75ohmyx8Y=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 20:38:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone14propurple3_f2b7b621868344fbad57cc76c088a5b5.qf3ti3fj43.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone14propurple3_f2b7b621868344fbad57cc76c088a5b5.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"qf3ti3fj43"},{"Name":"integrity","Value":"sha256-Wls9of/oWF7TTSHOcmjCbLJKtrTx7dWpZC75ohmyx8Y="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone14propurple3_f2b7b621868344fbad57cc76c088a5b5.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"112375"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Wls9of/oWF7TTSHOcmjCbLJKtrTx7dWpZC75ohmyx8Y=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 20:38:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone14propurple_8508c9e5ba624e989a932cd6f47f81db.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone14propurple_8508c9e5ba624e989a932cd6f47f81db.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Wth/x0OUXSUIgBA0MU691LXIgUv94RipZTup9fsoWPw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"70097"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Wth/x0OUXSUIgBA0MU691LXIgUv94RipZTup9fsoWPw=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 20:38:40 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone14propurple_8508c9e5ba624e989a932cd6f47f81db.yyrryoxldj.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone14propurple_8508c9e5ba624e989a932cd6f47f81db.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"yyrryoxldj"},{"Name":"integrity","Value":"sha256-Wth/x0OUXSUIgBA0MU691LXIgUv94RipZTup9fsoWPw="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone14propurple_8508c9e5ba624e989a932cd6f47f81db.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"70097"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Wth/x0OUXSUIgBA0MU691LXIgUv94RipZTup9fsoWPw=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 20:38:40 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone15promax1mps_10cc539dff3741878ead2777a3ec5320.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone15promax1mps_10cc539dff3741878ead2777a3ec5320.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5y5GgWmAT4K6IVJO8fXCLU7zso2hGaRcw7SSsGrRtbw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"201339"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00225y5GgWmAT4K6IVJO8fXCLU7zso2hGaRcw7SSsGrRtbw=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 15:01:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone15promax1mps_10cc539dff3741878ead2777a3ec5320.pc50emlqm1.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone15promax1mps_10cc539dff3741878ead2777a3ec5320.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"pc50emlqm1"},{"Name":"integrity","Value":"sha256-5y5GgWmAT4K6IVJO8fXCLU7zso2hGaRcw7SSsGrRtbw="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone15promax1mps_10cc539dff3741878ead2777a3ec5320.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"201339"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00225y5GgWmAT4K6IVJO8fXCLU7zso2hGaRcw7SSsGrRtbw=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 15:01:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone15promax1mps_dce52e557cd74324b9003c6443fd5928.d2t3r0yb1t.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone15promax1mps_dce52e557cd74324b9003c6443fd5928.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"d2t3r0yb1t"},{"Name":"integrity","Value":"sha256-G2\u002BnuK1Rq9v9sNKitdujQa9YbQ8sL6t5TIkD8EJcT0s="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone15promax1mps_dce52e557cd74324b9003c6443fd5928.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"260408"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022G2\u002BnuK1Rq9v9sNKitdujQa9YbQ8sL6t5TIkD8EJcT0s=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Nov 2025 22:47:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone15promax1mps_dce52e557cd74324b9003c6443fd5928.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone15promax1mps_dce52e557cd74324b9003c6443fd5928.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-G2\u002BnuK1Rq9v9sNKitdujQa9YbQ8sL6t5TIkD8EJcT0s="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"260408"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022G2\u002BnuK1Rq9v9sNKitdujQa9YbQ8sL6t5TIkD8EJcT0s=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Nov 2025 22:47:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone15promax_73134c382d164a03a736e295783dfbc0.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone15promax_73134c382d164a03a736e295783dfbc0.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-8JeqzhxP/hiGnIhWaNgeREF1p472OSONmmrlfvbQA7Q="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"88503"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00228JeqzhxP/hiGnIhWaNgeREF1p472OSONmmrlfvbQA7Q=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:09:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone15promax_73134c382d164a03a736e295783dfbc0.kvufi7d6hy.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone15promax_73134c382d164a03a736e295783dfbc0.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kvufi7d6hy"},{"Name":"integrity","Value":"sha256-8JeqzhxP/hiGnIhWaNgeREF1p472OSONmmrlfvbQA7Q="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone15promax_73134c382d164a03a736e295783dfbc0.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"88503"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00228JeqzhxP/hiGnIhWaNgeREF1p472OSONmmrlfvbQA7Q=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:09:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_02b84451b5fe42adadb8475c1ad18964.2zabkiea45.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_02b84451b5fe42adadb8475c1ad18964.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2zabkiea45"},{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_02b84451b5fe42adadb8475c1ad18964.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:06:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_02b84451b5fe42adadb8475c1ad18964.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_02b84451b5fe42adadb8475c1ad18964.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:06:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_0435409dbe6f4ef8b10916bde6180ac5.2zabkiea45.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_0435409dbe6f4ef8b10916bde6180ac5.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2zabkiea45"},{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_0435409dbe6f4ef8b10916bde6180ac5.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:01:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_0435409dbe6f4ef8b10916bde6180ac5.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_0435409dbe6f4ef8b10916bde6180ac5.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:01:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_28a682dd69c44ce9837065e792903933.2zabkiea45.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_28a682dd69c44ce9837065e792903933.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2zabkiea45"},{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_28a682dd69c44ce9837065e792903933.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:09:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_28a682dd69c44ce9837065e792903933.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_28a682dd69c44ce9837065e792903933.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:09:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_6f0ee2351e6241fe8e5b796847b6debc.2zabkiea45.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_6f0ee2351e6241fe8e5b796847b6debc.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2zabkiea45"},{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_6f0ee2351e6241fe8e5b796847b6debc.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 15:01:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_6f0ee2351e6241fe8e5b796847b6debc.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_6f0ee2351e6241fe8e5b796847b6debc.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 15:01:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_97517597dce4461e9e0142d77f041f35.2zabkiea45.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_97517597dce4461e9e0142d77f041f35.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2zabkiea45"},{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_97517597dce4461e9e0142d77f041f35.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:39:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_97517597dce4461e9e0142d77f041f35.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_97517597dce4461e9e0142d77f041f35.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:39:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_9f8d37bc8ce847368c05790dc5afe112.2zabkiea45.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_9f8d37bc8ce847368c05790dc5afe112.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2zabkiea45"},{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_9f8d37bc8ce847368c05790dc5afe112.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Nov 2025 22:47:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_9f8d37bc8ce847368c05790dc5afe112.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_9f8d37bc8ce847368c05790dc5afe112.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Nov 2025 22:47:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_d0372579a64041ebaa5ab6d0e8f6694c.2zabkiea45.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_d0372579a64041ebaa5ab6d0e8f6694c.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2zabkiea45"},{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_d0372579a64041ebaa5ab6d0e8f6694c.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:37:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/Iphone16promaxallcolours_d0372579a64041ebaa5ab6d0e8f6694c.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Iphone16promaxallcolours_d0372579a64041ebaa5ab6d0e8f6694c.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"37887"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022TogBThBiGZkCQLi6DFPsXUyYuJLXam\u002BsEulW8n5O5dM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 13 Nov 2025 14:37:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone16_3563df783e594362836a6341dd5b908f.c8bh893f5x.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone16_3563df783e594362836a6341dd5b908f.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"c8bh893f5x"},{"Name":"integrity","Value":"sha256-5PAqLP7gHJKLckcIE\u002BjBDaOrQ2YlygTPDIaMkjVjAT4="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone16_3563df783e594362836a6341dd5b908f.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"20588"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00225PAqLP7gHJKLckcIE\u002BjBDaOrQ2YlygTPDIaMkjVjAT4=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:06:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone16_3563df783e594362836a6341dd5b908f.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone16_3563df783e594362836a6341dd5b908f.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5PAqLP7gHJKLckcIE\u002BjBDaOrQ2YlygTPDIaMkjVjAT4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"20588"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00225PAqLP7gHJKLckcIE\u002BjBDaOrQ2YlygTPDIaMkjVjAT4=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:06:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone7_6aac7d91df1849d2b504f59eec35a88b.e2nwcmrsls.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone7_6aac7d91df1849d2b504f59eec35a88b.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"e2nwcmrsls"},{"Name":"integrity","Value":"sha256-Om\u002BQPZQAbVTQLr4nlDzoyFwPmNkeZH2GseQ\u002Bdk3Hl0s="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/iphone7_6aac7d91df1849d2b504f59eec35a88b.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"101467"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Om\u002BQPZQAbVTQLr4nlDzoyFwPmNkeZH2GseQ\u002Bdk3Hl0s=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 19:58:49 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/iphone7_6aac7d91df1849d2b504f59eec35a88b.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\iphone7_6aac7d91df1849d2b504f59eec35a88b.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Om\u002BQPZQAbVTQLr4nlDzoyFwPmNkeZH2GseQ\u002Bdk3Hl0s="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"101467"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Om\u002BQPZQAbVTQLr4nlDzoyFwPmNkeZH2GseQ\u002Bdk3Hl0s=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 19:58:49 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/logo2_f597d4a072aa472db531b34c2a88b086.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\logo2_f597d4a072aa472db531b34c2a88b086.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Wft8DZSkFC1C/YECFMrSP2w6Xf6KppgfCJMdfZFIdNc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"13706"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Wft8DZSkFC1C/YECFMrSP2w6Xf6KppgfCJMdfZFIdNc=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 15:32:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/logo2_f597d4a072aa472db531b34c2a88b086.tbbgalyey6.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\logo2_f597d4a072aa472db531b34c2a88b086.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"tbbgalyey6"},{"Name":"integrity","Value":"sha256-Wft8DZSkFC1C/YECFMrSP2w6Xf6KppgfCJMdfZFIdNc="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/logo2_f597d4a072aa472db531b34c2a88b086.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"13706"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Wft8DZSkFC1C/YECFMrSP2w6Xf6KppgfCJMdfZFIdNc=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 15:32:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/macbook2_4fdb00380c0c4908a45095856428c5c6.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\macbook2_4fdb00380c0c4908a45095856428c5c6.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-a6WLq2VsKJPNw58lD93NtPyzv\u002Bf\u002B/1cOOJTq7tDUS/c="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"83042"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022a6WLq2VsKJPNw58lD93NtPyzv\u002Bf\u002B/1cOOJTq7tDUS/c=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:04:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/macbook2_4fdb00380c0c4908a45095856428c5c6.xl8s4z5crl.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\macbook2_4fdb00380c0c4908a45095856428c5c6.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"xl8s4z5crl"},{"Name":"integrity","Value":"sha256-a6WLq2VsKJPNw58lD93NtPyzv\u002Bf\u002B/1cOOJTq7tDUS/c="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/macbook2_4fdb00380c0c4908a45095856428c5c6.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"83042"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022a6WLq2VsKJPNw58lD93NtPyzv\u002Bf\u002B/1cOOJTq7tDUS/c=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 20:04:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/peach_80415343063748d3ab709c1b688a1232.8lkznfdjca.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\peach_80415343063748d3ab709c1b688a1232.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"8lkznfdjca"},{"Name":"integrity","Value":"sha256-/PWsF69yWIVd7cjnA/rZH8cMlpLxINacM/wLG6zhqCg="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/peach_80415343063748d3ab709c1b688a1232.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"6236"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022/PWsF69yWIVd7cjnA/rZH8cMlpLxINacM/wLG6zhqCg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 17:13:21 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/peach_80415343063748d3ab709c1b688a1232.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\peach_80415343063748d3ab709c1b688a1232.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-/PWsF69yWIVd7cjnA/rZH8cMlpLxINacM/wLG6zhqCg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"6236"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022/PWsF69yWIVd7cjnA/rZH8cMlpLxINacM/wLG6zhqCg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 05 Nov 2025 17:13:21 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/pink_5b5de5b80a8145cea2d17ca6a2079532.2r275wrc2x.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\pink_5b5de5b80a8145cea2d17ca6a2079532.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2r275wrc2x"},{"Name":"integrity","Value":"sha256-UqHu/z2pS0\u002B\u002BJeX80aftd\u002BQrQPzyJ30MRVDnZ6rRFUY="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/pink_5b5de5b80a8145cea2d17ca6a2079532.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"13324"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022UqHu/z2pS0\u002B\u002BJeX80aftd\u002BQrQPzyJ30MRVDnZ6rRFUY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 16:29:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/pink_5b5de5b80a8145cea2d17ca6a2079532.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\pink_5b5de5b80a8145cea2d17ca6a2079532.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-UqHu/z2pS0\u002B\u002BJeX80aftd\u002BQrQPzyJ30MRVDnZ6rRFUY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"13324"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022UqHu/z2pS0\u002B\u002BJeX80aftd\u002BQrQPzyJ30MRVDnZ6rRFUY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 16:29:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/samsungs10(2)_61364d4a212846cf9a013045ee963ece.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\samsungs10(2)_61364d4a212846cf9a013045ee963ece.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-nLSACLlKjPW0YwXZfnRswBu5w9Kztf1OeKxWIzOHlcI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"80697"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022nLSACLlKjPW0YwXZfnRswBu5w9Kztf1OeKxWIzOHlcI=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 19:46:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/samsungs10(2)_61364d4a212846cf9a013045ee963ece.smbaisbsw7.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\samsungs10(2)_61364d4a212846cf9a013045ee963ece.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"smbaisbsw7"},{"Name":"integrity","Value":"sha256-nLSACLlKjPW0YwXZfnRswBu5w9Kztf1OeKxWIzOHlcI="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/samsungs10(2)_61364d4a212846cf9a013045ee963ece.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"80697"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022nLSACLlKjPW0YwXZfnRswBu5w9Kztf1OeKxWIzOHlcI=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 19:46:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/samsungs10(3)_6a33305cc97e4d7ca359b6797d26c4f5.52ts44yx7y.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\samsungs10(3)_6a33305cc97e4d7ca359b6797d26c4f5.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"52ts44yx7y"},{"Name":"integrity","Value":"sha256-HfZ6B1d/Dvpr1oQRwayTKoNtURBTtHl2JuVOTnwGCf4="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/samsungs10(3)_6a33305cc97e4d7ca359b6797d26c4f5.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"77638"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022HfZ6B1d/Dvpr1oQRwayTKoNtURBTtHl2JuVOTnwGCf4=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 19:46:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/samsungs10(3)_6a33305cc97e4d7ca359b6797d26c4f5.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\samsungs10(3)_6a33305cc97e4d7ca359b6797d26c4f5.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-HfZ6B1d/Dvpr1oQRwayTKoNtURBTtHl2JuVOTnwGCf4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"77638"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022HfZ6B1d/Dvpr1oQRwayTKoNtURBTtHl2JuVOTnwGCf4=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 19:46:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/samsungs10(4_1e7adff6315b4641a9ab6d486bb51c59.bw8pu5kv02.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\samsungs10(4_1e7adff6315b4641a9ab6d486bb51c59.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"bw8pu5kv02"},{"Name":"integrity","Value":"sha256-Sws3OHB/5MJNOkk/NqXoVZRW/Cf6h0axypcsFx\u002BWFn0="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/samsungs10(4_1e7adff6315b4641a9ab6d486bb51c59.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"48132"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Sws3OHB/5MJNOkk/NqXoVZRW/Cf6h0axypcsFx\u002BWFn0=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 18:49:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/samsungs10(4_1e7adff6315b4641a9ab6d486bb51c59.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\samsungs10(4_1e7adff6315b4641a9ab6d486bb51c59.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Sws3OHB/5MJNOkk/NqXoVZRW/Cf6h0axypcsFx\u002BWFn0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"48132"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Sws3OHB/5MJNOkk/NqXoVZRW/Cf6h0axypcsFx\u002BWFn0=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 18:49:15 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/samsungs10(4_d5df1e97f13643d9868f15c2ef61e912.bw8pu5kv02.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\samsungs10(4_d5df1e97f13643d9868f15c2ef61e912.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"bw8pu5kv02"},{"Name":"integrity","Value":"sha256-Sws3OHB/5MJNOkk/NqXoVZRW/Cf6h0axypcsFx\u002BWFn0="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/samsungs10(4_d5df1e97f13643d9868f15c2ef61e912.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"48132"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Sws3OHB/5MJNOkk/NqXoVZRW/Cf6h0axypcsFx\u002BWFn0=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 19:46:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/samsungs10(4_d5df1e97f13643d9868f15c2ef61e912.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\samsungs10(4_d5df1e97f13643d9868f15c2ef61e912.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Sws3OHB/5MJNOkk/NqXoVZRW/Cf6h0axypcsFx\u002BWFn0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"48132"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Sws3OHB/5MJNOkk/NqXoVZRW/Cf6h0axypcsFx\u002BWFn0=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 19:46:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/samsungs10_ae39eba3e62e4e2d80c74e15bf610756.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\samsungs10_ae39eba3e62e4e2d80c74e15bf610756.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-gPzPLWcZne7SxbjfGTlKfqUH/6ZYAMqgKde7OqJus38="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"71072"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022gPzPLWcZne7SxbjfGTlKfqUH/6ZYAMqgKde7OqJus38=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 19:46:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/samsungs10_ae39eba3e62e4e2d80c74e15bf610756.s5nddkdy07.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\samsungs10_ae39eba3e62e4e2d80c74e15bf610756.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"s5nddkdy07"},{"Name":"integrity","Value":"sha256-gPzPLWcZne7SxbjfGTlKfqUH/6ZYAMqgKde7OqJus38="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/samsungs10_ae39eba3e62e4e2d80c74e15bf610756.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"71072"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022gPzPLWcZne7SxbjfGTlKfqUH/6ZYAMqgKde7OqJus38=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 19:46:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/smartphones21_739af5392fc146fe9b50bfd95c06488a.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\smartphones21_739af5392fc146fe9b50bfd95c06488a.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-R5X5wLnehZ5cLce0AhlK0ITNWplyUwHB9uVlTBIcawM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"62782"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022R5X5wLnehZ5cLce0AhlK0ITNWplyUwHB9uVlTBIcawM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 18:39:44 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/smartphones21_739af5392fc146fe9b50bfd95c06488a.n8peuoqlw3.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\smartphones21_739af5392fc146fe9b50bfd95c06488a.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"n8peuoqlw3"},{"Name":"integrity","Value":"sha256-R5X5wLnehZ5cLce0AhlK0ITNWplyUwHB9uVlTBIcawM="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/smartphones21_739af5392fc146fe9b50bfd95c06488a.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"62782"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022R5X5wLnehZ5cLce0AhlK0ITNWplyUwHB9uVlTBIcawM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 18:39:44 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/smartphones21_8eb4d80cc8184998aa737045c87aa4f2.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\smartphones21_8eb4d80cc8184998aa737045c87aa4f2.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-R5X5wLnehZ5cLce0AhlK0ITNWplyUwHB9uVlTBIcawM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"62782"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022R5X5wLnehZ5cLce0AhlK0ITNWplyUwHB9uVlTBIcawM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 18:45:08 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/smartphones21_8eb4d80cc8184998aa737045c87aa4f2.n8peuoqlw3.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\smartphones21_8eb4d80cc8184998aa737045c87aa4f2.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"n8peuoqlw3"},{"Name":"integrity","Value":"sha256-R5X5wLnehZ5cLce0AhlK0ITNWplyUwHB9uVlTBIcawM="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/smartphones21_8eb4d80cc8184998aa737045c87aa4f2.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"62782"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022R5X5wLnehZ5cLce0AhlK0ITNWplyUwHB9uVlTBIcawM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 18:45:08 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/tobi_447b67350e684100993b2baa75040448.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\tobi_447b67350e684100993b2baa75040448.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-hEtLjw6QMDPYdu1FVNaIKm\u002B/7CNTgWqVfwN8m8pWPjc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"547284"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022hEtLjw6QMDPYdu1FVNaIKm\u002B/7CNTgWqVfwN8m8pWPjc=\u0022"},{"Name":"Last-Modified","Value":"Fri, 07 Nov 2025 00:56:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/tobi_447b67350e684100993b2baa75040448.otdiqtzanp.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\tobi_447b67350e684100993b2baa75040448.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"otdiqtzanp"},{"Name":"integrity","Value":"sha256-hEtLjw6QMDPYdu1FVNaIKm\u002B/7CNTgWqVfwN8m8pWPjc="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/tobi_447b67350e684100993b2baa75040448.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"547284"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022hEtLjw6QMDPYdu1FVNaIKm\u002B/7CNTgWqVfwN8m8pWPjc=\u0022"},{"Name":"Last-Modified","Value":"Fri, 07 Nov 2025 00:56:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/woman_17b58fb05ec042b191e2404c9a03f675.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\woman_17b58fb05ec042b191e2404c9a03f675.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-zGTuhEhKpwVhskM94sBlPz8iJIU\u002BL9I4c3AzoP2aVo0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"283405"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022zGTuhEhKpwVhskM94sBlPz8iJIU\u002BL9I4c3AzoP2aVo0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 16:29:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/woman_17b58fb05ec042b191e2404c9a03f675.olkmj02ly7.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\woman_17b58fb05ec042b191e2404c9a03f675.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"olkmj02ly7"},{"Name":"integrity","Value":"sha256-zGTuhEhKpwVhskM94sBlPz8iJIU\u002BL9I4c3AzoP2aVo0="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/woman_17b58fb05ec042b191e2404c9a03f675.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"283405"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022zGTuhEhKpwVhskM94sBlPz8iJIU\u002BL9I4c3AzoP2aVo0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 16:29:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/woman_2fe687fe1170471092dd48a540e666db.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\woman_2fe687fe1170471092dd48a540e666db.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-zGTuhEhKpwVhskM94sBlPz8iJIU\u002BL9I4c3AzoP2aVo0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"283405"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022zGTuhEhKpwVhskM94sBlPz8iJIU\u002BL9I4c3AzoP2aVo0=\u0022"},{"Name":"Last-Modified","Value":"Wed, 29 Oct 2025 22:00:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/gadgetmart-backend.Server/images/woman_2fe687fe1170471092dd48a540e666db.olkmj02ly7.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\woman_2fe687fe1170471092dd48a540e666db.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"olkmj02ly7"},{"Name":"integrity","Value":"sha256-zGTuhEhKpwVhskM94sBlPz8iJIU\u002BL9I4c3AzoP2aVo0="},{"Name":"label","Value":"_content/gadgetmart-backend.Server/images/woman_2fe687fe1170471092dd48a540e666db.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"283405"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022zGTuhEhKpwVhskM94sBlPz8iJIU\u002BL9I4c3AzoP2aVo0=\u0022"},{"Name":"Last-Modified","Value":"Wed, 29 Oct 2025 22:00:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

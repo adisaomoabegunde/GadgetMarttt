@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35323.107
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gadgetmart-backend.Server", "gadgetmart-backend.Server\gadgetmart-backend.Server.csproj", "{0F8386B6-7CBC-4F81-9570-124D254F07E0}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "gadgetmart-backend.client", "gadgetmart-backend.client\gadgetmart-backend.client.esproj", "{2812D387-54B6-4FB1-BFFA-ADF7294BF89F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0F8386B6-7CBC-4F81-9570-124D254F07E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F8386B6-7CBC-4F81-9570-124D254F07E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F8386B6-7CBC-4F81-9570-124D254F07E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F8386B6-7CBC-4F81-9570-124D254F07E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2812D387-54B6-4FB1-BFFA-ADF7294BF89F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2812D387-54B6-4FB1-BFFA-ADF7294BF89F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2812D387-54B6-4FB1-BFFA-ADF7294BF89F}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{2812D387-54B6-4FB1-BFFA-ADF7294BF89F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2812D387-54B6-4FB1-BFFA-ADF7294BF89F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2812D387-54B6-4FB1-BFFA-ADF7294BF89F}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {87D66460-CBEB-4ED0-A07A-03F8DFD5785F}
+	EndGlobalSection
+EndGlobal

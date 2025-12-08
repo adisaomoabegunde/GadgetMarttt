@@ -1,0 +1,8 @@
+﻿CREATE TABLE dbo.GADGET_IMAGE
+(
+    image_id INT IDENTITY(1,1) PRIMARY KEY,
+    gadget_id INT NOT NULL,
+    image_url VARCHAR(255) NOT NULL,
+    CONSTRAINT FK_GADGET_IMAGE_GADGET FOREIGN KEY (gadget_id)
+        REFERENCES dbo.GADGET(gadget_id)
+);

@@ -1,0 +1,6 @@
+@gadgetmart_backend.Server_HostAddress = https://localhost:7030
+
+GET {{gadgetmart_backend.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

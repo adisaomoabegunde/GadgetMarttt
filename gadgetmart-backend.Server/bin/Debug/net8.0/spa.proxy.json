@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:5173",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\user\\OneDrive\\Desktop\\gadgetmart\\backend\\gadgetmart-backend\\gadgetmart-backend.Server\\..\\gadgetmart-backend.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
